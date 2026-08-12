@@ -162,6 +162,7 @@ OS packages):
    ghcr.io/berriai/litellm             (Apache-2.0 Python dependencies)
    nvcr.io/nim/openai/gpt-oss-120b     (gpt-oss-120b model)
    nvcr.io/nvidia/vllm                 (vLLM runtime)
+   milvusdb/milvus                     (Milvus vector database)
 
 Full Apache License, Version 2.0 Text:
 --------------------------------------------------------------------------------
@@ -377,6 +378,7 @@ OS packages):
    alpine                                  (musl libc, many utilities)
    ghcr.io/berriai/litellm                 (LiteLLM project + Python deps)
    nvcr.io/nvidia/vllm                     (BAAI/bge-m3 embedding model)
+   milvusdb/milvus                         (Milvus vector database and base packages)
 
 Full MIT License Text:
 --------------------------------------------------------------------------------
@@ -410,6 +412,7 @@ Images that introduce BSD-2-Clause or BSD-3-Clause software:
 
    alpine                                  (BSD-licensed Alpine packages)
    ghcr.io/berriai/litellm                 (BSD-licensed Python deps)
+   milvusdb/milvus                         (BSD-licensed components)
 
 Full BSD 2-Clause License Text:
 --------------------------------------------------------------------------------
@@ -480,6 +483,7 @@ Images that introduce ISC-licensed software:
 
    alpine                                  (ISC-licensed Alpine packages)
    ghcr.io/berriai/litellm                 (e.g. dnspython)
+   milvusdb/milvus                         (ISC-licensed components)
 
 Full ISC License Text:
 --------------------------------------------------------------------------------
@@ -508,6 +512,7 @@ some distribution utilities):
 
    alpine                                  (MPL-2.0 Alpine packages)
    ghcr.io/berriai/litellm                 (certifi CA bundle)
+   milvusdb/milvus                         (MPL-2.0 components)
 
 Full Mozilla Public License 2.0 Text:
 --------------------------------------------------------------------------------
@@ -884,6 +889,7 @@ Images that introduce the CPython interpreter (covered by the PSF
 License):
 
    ghcr.io/berriai/litellm                 (CPython runtime from its base)
+   milvusdb/milvus                         (PSF-2.0 components)
 
 Full Python Software Foundation License Text:
 --------------------------------------------------------------------------------
@@ -1038,6 +1044,7 @@ library and a few utilities):
 
    alpine                                  (zlib package)
    ghcr.io/berriai/litellm                 (zlib via Debian base)
+   milvusdb/milvus                         (zlib via Ubuntu base)
 
 Full Zlib License Text:
 --------------------------------------------------------------------------------
@@ -1072,6 +1079,7 @@ Images that introduce curl / libcurl:
    curlimages/curl                         (curl is the image's headline
                                             contribution on top of the
                                             Alpine base)
+   milvusdb/milvus                         (libcurl via Ubuntu base)
 
 Full curl License Text (https://curl.se/docs/copyright.html):
 --------------------------------------------------------------------------------
@@ -1109,6 +1117,9 @@ families via their OS base layer:
                                            plus additional GPL/LGPL utilities)
    ghcr.io/berriai/litellm                 (glibc LGPL-2.1 and various
                                            GPL-2.0 utilities via Debian base)
+   milvusdb/milvus                         (GPL-2.0, GPL-3.0, LGPL-2.1/3.0
+                                           components via Ubuntu base and
+                                           vendored dependencies)
 
 Per-package GPL/LGPL notices and the corresponding source offers ship
 inside each image:
